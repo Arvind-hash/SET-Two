@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Expenses Tracker | About</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo"><i class='bx bx-wallet'></i><span>SmartExpenses</span></div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li><li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="about.html" class="active">About</a></li><li><a href="contact.html">Contact</a></li>
+        <li id="adminNavLink" style="display: none;"><a href="admin.html">Admin Panel</a></li>
+      </ul>
+      <div class="auth-buttons"><button class="btn-login" id="loginBtn">Login</button><button class="btn-signup" id="signupBtn">Sign Up</button></div>
+      <div class="user-info" id="userInfo" style="display: none;"><i class='bx bx-user-circle'></i><span id="userEmail"></span><button class="btn-logout" id="logoutBtnNav">Logout</button></div>
+    </div>
+  </nav>
+
+  <section class="about-page">
+    <div class="about-container">
+      <div class="about-header"><h1>About <span class="highlight">Smart Expenses Tracker</span></h1><p>Your trusted partner in financial wellness</p></div>
+      <div class="about-content">
+        <div class="about-text"><h2>Our Mission</h2><p>Empower individuals with multi‑currency budgeting, real‑time insights, and complete data privacy.</p><h2>What Makes Us Different?</h2><ul><li><i class='bx bx-check-circle'></i> Multi‑currency support</li><li><i class='bx bx-check-circle'></i> Admin dashboard for insights</li><li><i class='bx bx-check-circle'></i> Local storage – your data stays with you</li></ul></div>
+        <div class="about-stats"><div class="stat-box"><i class='bx bx-calendar'></i><h3>Since 2025</h3><p>Modern expense tracking</p></div><div class="stat-box"><i class='bx bx-user'></i><h3>10,000+</h3><p>Happy users</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><p>© 2025 Smart Expenses Tracker™ | Secure & Private</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>

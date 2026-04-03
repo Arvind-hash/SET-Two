@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel | Smart Expenses Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="admin.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+</head>
+<body>
+  <nav class="navbar">...</nav>
+  <main class="admin-main">
+    <div class="admin-container">
+      <h1><i class='bx bx-shield-alt'></i> Admin Dashboard</h1>
+      <p>Manage users & monitor financial activity</p>
+      <div class="admin-stats" id="adminStats">
+        <div class="stat-card"><i class='bx bx-group'></i><h3 id="totalUsers">0</h3><p>Total Users</p></div>
+        <div class="stat-card"><i class='bx bx-calendar'></i><h3 id="newUsersMonth">0</h3><p>New (30d)</p></div>
+      </div>
+      <div class="user-table-container">
+        <h2><i class='bx bx-list-ul'></i> Registered Users</h2>
+        <div class="table-wrapper">
+          <table class="user-table">
+            <thead><tr><th>Name</th><th>Email</th><th>City</th><th>State</th><th>Country</th><th>Currency</th><th>Budget (in currency)</th><th>Registered</th><th>Actions</th></tr></thead>
+            <tbody id="userTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer"><p>Admin Panel | Smart Expenses Tracker</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
+<!-- Back Button -->
+<div class="back-button-container">
+  <button class="btn-back" onclick="goBack()">
+    <i class='bx bx-arrow-back'></i> Back to Home
+  </button>
+</div>

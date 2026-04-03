@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Expenses Tracker | Home</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><i class='bx bx-wallet'></i><span>SmartExpenses</span></div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li id="adminNavLink" style="display: none;"><a href="admin.html">Admin Panel</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button class="btn-login" id="loginBtn">Login</button>
+                <button class="btn-signup" id="signupBtn">Sign Up</button>
+            </div>
+            <div class="user-info" id="userInfo" style="display: none;">
+                <i class='bx bx-user-circle'></i><span id="userEmail"></span>
+                <button class="btn-logout" id="logoutBtnNav">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to <span class="highlight">Smart Expenses Tracker</span></h1>
+            <p>Multi‑currency budgeting, expense tracking, and admin insights — all in one place.</p>
+            <div class="hero-buttons">
+                <a href="dashboard.html" class="btn-primary">Get Started <i class='bx bx-right-arrow-alt'></i></a>
+                <a href="#features" class="btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-card"><i class='bx bx-trending-up'></i>
+                <h3>5000+</h3>
+                <p>Active Users</p>
+            </div>
+            <div class="stat-card"><i class='bx bx-dollar-circle'></i>
+                <h3>$2M+</h3>
+                <p>Tracked Expenses</p>
+            </div>
+            <div class="stat-card"><i class='bx bx-smile'></i>
+                <h3>98%</h3>
+                <p>Satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <h2>Why Choose Us?</h2>
+        <div class="features-grid">
+            <div class="feature-card"><i class='bx bx-line-chart'></i>
+                <h3>Real-time Analytics</h3>
+                <p>Interactive charts</p>
+            </div>
+            <div class="feature-card"><i class='bx bx-category'></i>
+                <h3>Smart Categories</h3>
+                <p>Food, Travel, etc.</p>
+            </div>
+            <div class="feature-card"><i class='bx bx-currency'></i>
+                <h3>Multi-Currency</h3>
+                <p>Live exchange rates</p>
+            </div>
+            <div class="feature-card"><i class='bx bx-bell'></i>
+                <h3>Budget Alerts</h3>
+                <p>Avoid overspending</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Auth Modal -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="loginForm" class="auth-form">
+                <h2>Login</h2>
+                <input type="email" id="loginEmail" placeholder="Email" required>
+                <input type="password" id="loginPassword" placeholder="Password" required>
+                <button id="submitLogin">Login</button>
+                <p>Don't have an account? <a href="#" id="switchToSignup">Sign Up</a></p>
+            </div>
+            <div id="signupForm" class="auth-form" style="display: none;">
+                <h2>Sign Up</h2>
+                <input type="text" id="signupName" placeholder="Full Name" required>
+                <input type="email" id="signupEmail" placeholder="Email" required>
+                <input type="password" id="signupPassword" placeholder="Password" required>
+                <input type="text" id="signupAddress" placeholder="Street Address" required>
+                <div class="address-row">
+                    <input type="text" id="signupCity" placeholder="City" required>
+                    <input type="text" id="signupState" placeholder="State" required>
+                </div>
+                <input type="text" id="signupCountry" placeholder="Country" required>
+
+                <select id="signupCurrency" required>
+                    <option value="USD">USD - US Dollar</option>
+                    <option value="EUR">EUR - Euro</option>
+                    <option value="GBP">GBP - British Pound</option>
+                    <option value="INR" selected>INR - Indian Rupee</option>
+                    <option value="JPY">JPY - Japanese Yen</option>
+                    <option value="CAD">CAD - Canadian Dollar</option>
+                    <option value="AUD">AUD - Australian Dollar</option>
+                </select>
+                <input type="number" id="signupBudget" placeholder="Initial Budget (in your currency)" required>
+                <button id="submitSignup">Create Account</button>
+                <p>Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 Smart Expenses Tracker™ | Secure Multi‑Currency Budgeting</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
